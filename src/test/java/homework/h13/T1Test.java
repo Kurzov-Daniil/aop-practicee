@@ -8,7 +8,6 @@ public class T1Test {
 
   private T1 withFirstBad(int badVersion) {
     return new T1() {
-      @Override
       protected boolean isBadVersion(int version) {
         return version >= badVersion;
       }
